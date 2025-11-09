@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# System files
+.DS_Store
